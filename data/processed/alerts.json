@@ -1,9 +1,9 @@
 {
  "schema": "alerts-v2",
  "area_id": "godavari",
- "built_utc": "2026-11-28T14:21:46Z",
+ "built_utc": "2026-11-29T14:25:26Z",
  "gdacs": {
-  "fetched_utc": "2026-11-28T14:21:46Z",
+  "fetched_utc": "2026-11-29T14:25:26Z",
   "ok": true,
   "error": null,
   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH",
@@ -83,7 +83,7 @@
   ]
  },
  "sachet": {
-  "snapshot_utc": "2026-11-28T14:21:46Z",
+  "snapshot_utc": "2026-11-29T14:25:26Z",
   "ok": true,
   "error": null,
   "url": "https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml",
@@ -385,65 +385,11 @@
     "source": "Andhra Pradesh SDMA",
     "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795600845143008",
     "category": "Met"
-   },
-   {
-    "id": "1795600731846008",
-    "headline": "Lightning is Likely to occur over nlr-chillakur, ysr-porumamilla mandals . Please follow SDMA guidelines.",
-    "area": "nlr-chillakur, ysr-porumamilla mandals",
-    "issued": "2026-11-25T15:29:48+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795600731846008",
-    "category": "Met"
-   },
-   {
-    "id": "1795600549253008",
-    "headline": "Lightning is Likely to occur over mkp-pamur Mandal . Please follow SDMA guidelines.",
-    "area": "mkp-pamur Mandal",
-    "issued": "2026-11-25T15:26:31+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795600549253008",
-    "category": "Met"
-   },
-   {
-    "id": "1795600441552008",
-    "headline": "Lightning is Likely to occur over ndl-uyyalawada, pln-ipur mandals . Please follow SDMA guidelines.",
-    "area": "ndl-uyyalawada, pln-ipur mandals",
-    "issued": "2026-11-25T15:24:46+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795600441552008",
-    "category": "Met"
-   },
-   {
-    "id": "1795599959016008",
-    "headline": "Lightning is Likely to occur over ndl-sanjamala, ctr-thavanampalle mandals . Please follow SDMA guidelines.",
-    "area": "ndl-sanjamala, ctr-thavanampalle mandals",
-    "issued": "2026-11-25T15:17:00+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795599959016008",
-    "category": "Met"
-   },
-   {
-    "id": "1795599444047008",
-    "headline": "Lightning is Likely to occur over pln-bollapalle, ctr-gudipala mandals . Please follow SDMA guidelines.",
-    "area": "pln-bollapalle, ctr-gudipala mandals",
-    "issued": "2026-11-25T15:07:58+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795599444047008",
-    "category": "Met"
-   },
-   {
-    "id": "1795599241686008",
-    "headline": "Lightning is Likely to occur over nlr-kondapuram, pln-nekarikallu mandals . Please follow SDMA guidelines.",
-    "area": "nlr-kondapuram, pln-nekarikallu mandals",
-    "issued": "2026-11-25T15:04:35+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795599241686008",
-    "category": "Met"
    }
   ],
   "feed_item_count": 100,
   "feed_pubdate": "Wed, 18 Nov 2026 11:22:18 GMT",
-  "feed_newest_item": "2026-11-28T19:16:39+05:30"
+  "feed_newest_item": "2026-11-29T06:41:45+05:30"
  },
  "none_text": "No current alerts for this area from GDACS or SACHET."
 }
