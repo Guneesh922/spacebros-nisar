@@ -1,9 +1,9 @@
 {
  "schema": "alerts-v2",
  "area_id": "godavari",
- "built_utc": "2026-11-29T14:25:26Z",
+ "built_utc": "2026-11-30T17:10:12Z",
  "gdacs": {
-  "fetched_utc": "2026-11-29T14:25:26Z",
+  "fetched_utc": "2026-11-30T17:10:12Z",
   "ok": true,
   "error": null,
   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH",
@@ -83,7 +83,7 @@
   ]
  },
  "sachet": {
-  "snapshot_utc": "2026-11-29T14:25:26Z",
+  "snapshot_utc": "2026-11-30T17:10:12Z",
   "ok": true,
   "error": null,
   "url": "https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml",
@@ -367,29 +367,11 @@
     "source": "Andhra Pradesh SDMA",
     "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795601520801008",
     "category": "Met"
-   },
-   {
-    "id": "1795601437042008",
-    "headline": "Lightning is Likely to occur over nlr-varikuntapadu Mandal . Please follow SDMA guidelines.",
-    "area": "nlr-varikuntapadu Mandal",
-    "issued": "2026-11-25T15:41:10+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795601437042008",
-    "category": "Met"
-   },
-   {
-    "id": "1795600845143008",
-    "headline": "Lightning is Likely to occur over ysr-bkodur Mandal . Please follow SDMA guidelines.",
-    "area": "ysr-bkodur Mandal",
-    "issued": "2026-11-25T15:31:21+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795600845143008",
-    "category": "Met"
    }
   ],
   "feed_item_count": 100,
   "feed_pubdate": "Wed, 18 Nov 2026 11:22:18 GMT",
-  "feed_newest_item": "2026-11-29T06:41:45+05:30"
+  "feed_newest_item": "2026-11-30T13:10:26+05:30"
  },
  "none_text": "No current alerts for this area from GDACS or SACHET."
 }
