@@ -1,9 +1,9 @@
 {
  "schema": "alerts-v2",
  "area_id": "godavari",
- "built_utc": "2026-12-02T00:02:32Z",
+ "built_utc": "2026-12-03T05:19:06Z",
  "gdacs": {
-  "fetched_utc": "2026-12-02T00:02:32Z",
+  "fetched_utc": "2026-12-03T05:19:06Z",
   "ok": true,
   "error": null,
   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH",
@@ -83,12 +83,102 @@
   ]
  },
  "sachet": {
-  "snapshot_utc": "2026-12-02T00:02:32Z",
+  "snapshot_utc": "2026-12-03T05:19:06Z",
   "ok": true,
   "error": null,
   "url": "https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml",
   "credit": "NDMA SACHET (CAP Integrated Alert System); feed states copyright 'public domain'",
   "items": [
+   {
+    "id": "1796203886923008",
+    "headline": "There is a possibility of lightning in your area. During thunderstorms, avoid trees, towers, poles, fields, and open spaces. Seek shelter in safe buildings - Andhra Pradesh Government.",
+    "area": "tpt-srikalahasti Mandal",
+    "issued": "2026-12-02T15:01:59+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796203886923008",
+    "category": "Met"
+   },
+   {
+    "id": "1796203265329008",
+    "headline": "There is a possibility of lightning in your area. During thunderstorms, avoid trees, towers, poles, fields, and open spaces. Seek shelter in safe buildings - Andhra Pradesh Government.",
+    "area": "tpt-venkatagiri Mandal",
+    "issued": "2026-12-02T14:51:40+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796203265329008",
+    "category": "Met"
+   },
+   {
+    "id": "1796199917025008",
+    "headline": "Lightning is Likely to occur over tpt-srikalahasti Mandal . Please follow SDMA guidelines.",
+    "area": "tpt-srikalahasti Mandal",
+    "issued": "2026-12-02T13:56:02+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796199917025008",
+    "category": "Met"
+   },
+   {
+    "id": "1796199840594008",
+    "headline": "Lightning is Likely to occur over nlr-buchireddipalem Mandal . Please follow SDMA guidelines.",
+    "area": "nlr-buchireddipalem Mandal",
+    "issued": "2026-12-02T13:54:35+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796199840594008",
+    "category": "Met"
+   },
+   {
+    "id": "1796199745108008",
+    "headline": "Lightning is Likely to occur over tpt-yerpedu, nlr-bogole mandals . Please follow SDMA guidelines.",
+    "area": "tpt-yerpedu, nlr-bogole mandals",
+    "issued": "2026-12-02T13:53:04+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796199745108008",
+    "category": "Met"
+   },
+   {
+    "id": "1796199216259008",
+    "headline": "Lightning is Likely to occur over nlr-dagadarthi, nlr-sangam mandals . Please follow SDMA guidelines.",
+    "area": "nlr-dagadarthi, nlr-sangam mandals",
+    "issued": "2026-12-02T13:44:57+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796199216259008",
+    "category": "Met"
+   },
+   {
+    "id": "1796196020734008",
+    "headline": "Lightning is Likely to occur over nlr-rapur Mandal . Please follow SDMA guidelines.",
+    "area": "nlr-rapur Mandal",
+    "issued": "2026-12-02T12:50:59+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796196020734008",
+    "category": "Met"
+   },
+   {
+    "id": "1796195770116008",
+    "headline": "Lightning is Likely to occur over nlr-podalakur Mandal . Please follow SDMA guidelines.",
+    "area": "nlr-podalakur Mandal",
+    "issued": "2026-12-02T12:46:50+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796195770116008",
+    "category": "Met"
+   },
+   {
+    "id": "1796195635084008",
+    "headline": "Lightning is Likely to occur over nlr-manubolu Mandal . Please follow SDMA guidelines.",
+    "area": "nlr-manubolu Mandal",
+    "issued": "2026-12-02T12:44:52+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796195635084008",
+    "category": "Met"
+   },
+   {
+    "id": "1796193360656008",
+    "headline": "Lightning is Likely to occur over nlr-venkatachalam, nlr-muthukur mandals . Please follow SDMA guidelines.",
+    "area": "nlr-venkatachalam, nlr-muthukur mandals",
+    "issued": "2026-12-02T12:06:58+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796193360656008",
+    "category": "Met"
+   },
    {
     "id": "1795793205019008",
     "headline": "There is a possibility of lightning in your area. During thunderstorms, avoid trees, towers, poles, fields, and open spaces. Seek shelter in safe buildings - Andhra Pradesh Government.",
@@ -115,101 +205,11 @@
     "source": "Andhra Pradesh SDMA",
     "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795705804048008",
     "category": "Met"
-   },
-   {
-    "id": "1795617034725008",
-    "headline": "Lightning is Likely to occur over plv-yramavaram Mandal . Please follow SDMA guidelines.",
-    "area": "plv-yramavaram Mandal",
-    "issued": "2026-11-25T20:01:03+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795617034725008",
-    "category": "Met"
-   },
-   {
-    "id": "1795613854027008",
-    "headline": "Lightning is Likely to occur over sss-madakasira Mandal . Please follow SDMA guidelines.",
-    "area": "sss-madakasira Mandal",
-    "issued": "2026-11-25T19:08:05+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795613854027008",
-    "category": "Met"
-   },
-   {
-    "id": "1795613710999008",
-    "headline": "Lightning is Likely to occur over sss-gorantla, sss-hindupur mandals . Please follow SDMA guidelines.",
-    "area": "sss-gorantla, sss-hindupur mandals",
-    "issued": "2026-11-25T19:06:00+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795613710999008",
-    "category": "Met"
-   },
-   {
-    "id": "1795613487409008",
-    "headline": "Lightning is Likely to occur over sss-lepakshi Mandal . Please follow SDMA guidelines.",
-    "area": "sss-lepakshi Mandal",
-    "issued": "2026-11-25T19:02:03+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795613487409008",
-    "category": "Met"
-   },
-   {
-    "id": "1795612134946008",
-    "headline": "Lightning is Likely to occur over tpt-doravarisatram Mandal . Please follow SDMA guidelines.",
-    "area": "tpt-doravarisatram Mandal",
-    "issued": "2026-11-25T18:39:34+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795612134946008",
-    "category": "Met"
-   },
-   {
-    "id": "1795611690534008",
-    "headline": "Lightning is Likely to occur over nlr-venkatachalam Mandal . Please follow SDMA guidelines.",
-    "area": "nlr-venkatachalam Mandal",
-    "issued": "2026-11-25T18:32:09+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795611690534008",
-    "category": "Met"
-   },
-   {
-    "id": "1795611605535008",
-    "headline": "Lightning is Likely to occur over nlr-muthukur, ctr-ramakuppam mandals . Please follow SDMA guidelines.",
-    "area": "nlr-muthukur, ctr-ramakuppam mandals",
-    "issued": "2026-11-25T18:30:36+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795611605535008",
-    "category": "Met"
-   },
-   {
-    "id": "1795610579014008",
-    "headline": "Lightning is Likely to occur over ctr-baireddipalle, sss-chilamathur, sss-kothacheruvu mandals . Please follow SDMA guidelines.",
-    "area": "ctr-baireddipalle, sss-chilamathur, sss-kothacheruvu mandals",
-    "issued": "2026-11-25T18:13:34+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795610579014008",
-    "category": "Met"
-   },
-   {
-    "id": "1795609503983008",
-    "headline": "There is a possibility of lightning in your area. During thunderstorms, avoid trees, towers, poles, fields, and open spaces. Seek shelter in safe buildings - Andhra Pradesh Government.",
-    "area": "anm-ramasamudram Mandal",
-    "issued": "2026-11-25T17:55:56+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795609503983008",
-    "category": "Met"
-   },
-   {
-    "id": "1795607965906008",
-    "headline": "Lightning is Likely to occur over ctr-baireddipalle Mandal . Please follow SDMA guidelines.",
-    "area": "ctr-baireddipalle Mandal",
-    "issued": "2026-11-25T17:30:00+05:30",
-    "source": "Andhra Pradesh SDMA",
-    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795607965906008",
-    "category": "Met"
    }
   ],
   "feed_item_count": 100,
   "feed_pubdate": "Wed, 18 Nov 2026 11:22:18 GMT",
-  "feed_newest_item": "2026-12-02T04:04:36+05:30"
+  "feed_newest_item": "2026-12-03T08:32:16+05:30"
  },
  "none_text": "No current alerts for this area from GDACS or SACHET."
 }
