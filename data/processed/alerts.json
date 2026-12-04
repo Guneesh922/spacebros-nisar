@@ -1,9 +1,9 @@
 {
  "schema": "alerts-v2",
  "area_id": "godavari",
- "built_utc": "2026-12-03T05:19:06Z",
+ "built_utc": "2026-12-04T06:08:22Z",
  "gdacs": {
-  "fetched_utc": "2026-12-03T05:19:06Z",
+  "fetched_utc": "2026-12-04T06:08:22Z",
   "ok": true,
   "error": null,
   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH",
@@ -84,8 +84,8 @@
  },
  "sachet": {
   "snapshot_utc": "2026-12-03T05:19:06Z",
-  "ok": true,
-  "error": null,
+  "ok": false,
+  "error": "ParseError: mismatched tag: line 10, column 2",
   "url": "https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml",
   "credit": "NDMA SACHET (CAP Integrated Alert System); feed states copyright 'public domain'",
   "items": [
@@ -206,10 +206,7 @@
     "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795705804048008",
     "category": "Met"
    }
-  ],
-  "feed_item_count": 100,
-  "feed_pubdate": "Wed, 18 Nov 2026 11:22:18 GMT",
-  "feed_newest_item": "2026-12-03T08:32:16+05:30"
+  ]
  },
  "none_text": "No current alerts for this area from GDACS or SACHET."
 }

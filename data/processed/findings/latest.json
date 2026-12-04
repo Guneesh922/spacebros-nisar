@@ -1,7 +1,7 @@
 {
  "schema": "findings-v1",
- "built_utc": "2026-12-03T05:22:55Z",
- "built_text": "3 Dec 2026, 10:52 IST",
+ "built_utc": "2026-12-04T06:12:42Z",
+ "built_text": "4 Dec 2026, 11:42 IST",
  "event_id": "arnab_2026",
  "official_banner": "This is not an official warning. For alerts, follow IMD, APSDMA and your district officers.",
  "official_links": [
@@ -36,20 +36,20 @@
  "data_as_of_text": "Radar picture taken 21 Nov 2026, 05:31, IST",
  "timestamps": {
   "picture": "Radar picture taken 21 Nov 2026, 05:31, IST",
-  "built": "Summary updated 3 Dec 2026, 10:52 IST"
+  "built": "Summary updated 4 Dec 2026, 11:42 IST"
  },
  "stale": false,
  "next_pass": {
   "role": "COAST",
   "track": 55,
   "last_pass": "2026-11-21",
-  "date": "2026-12-03",
-  "expected_utc": "2026-12-03T00:01:08Z",
+  "date": "2026-12-15",
+  "expected_utc": "2026-12-15T00:01:08Z",
   "first_expected": "2026-12-03",
-  "days_until": 0,
-  "overdue": false,
+  "days_until": 11,
+  "overdue": true,
   "basis": "last pass of the same track + n x 12 days (NISAR repeat), first date on or after today",
-  "text": "Next radar pass expected about 3 Dec. This is a schedule estimate. It can shift."
+  "text": "A radar pass was expected about 3 Dec but is not in the catalogue yet. The next one is about 15 Dec. Dates can shift."
  },
  "next_passes": [
   {
@@ -1739,8 +1739,8 @@
   }
  ],
  "age": {
-  "days_since_pass": 12,
-  "text": "Last radar pass 12 days ago."
+  "days_since_pass": 13,
+  "text": "Last radar pass 13 days ago."
  },
  "archive": false,
  "alerts_ref": "data/processed/alerts.json",
