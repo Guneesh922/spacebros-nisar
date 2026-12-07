@@ -1,7 +1,7 @@
 {
  "schema": "findings-v1",
- "built_utc": "2026-12-06T14:36:20Z",
- "built_text": "6 Dec 2026, 20:06 IST",
+ "built_utc": "2026-12-07T17:23:33Z",
+ "built_text": "7 Dec 2026, 22:53 IST",
  "event_id": "arnab_2026",
  "official_banner": "This is not an official warning. For alerts, follow IMD, APSDMA and your district officers.",
  "official_links": [
@@ -36,9 +36,9 @@
  "data_as_of_text": "Radar picture taken 21 Nov 2026, 05:31, IST",
  "timestamps": {
   "picture": "Radar picture taken 21 Nov 2026, 05:31, IST",
-  "built": "Summary updated 6 Dec 2026, 20:06 IST"
+  "built": "Summary updated 7 Dec 2026, 22:53 IST"
  },
- "stale": false,
+ "stale": true,
  "next_pass": {
   "role": "COAST",
   "track": 55,
@@ -46,7 +46,7 @@
   "date": "2026-12-15",
   "expected_utc": "2026-12-15T00:01:08Z",
   "first_expected": "2026-12-03",
-  "days_until": 9,
+  "days_until": 8,
   "overdue": true,
   "basis": "last pass of the same track + n x 12 days (NISAR repeat), first date on or after today",
   "text": "A radar pass was expected about 3 Dec but is not in the catalogue yet. The next one is about 15 Dec. Dates can shift."
@@ -67,7 +67,7 @@
    "expected_utc": "2026-12-02T13:01:52Z"
   }
  ],
- "state": "recovery",
+ "state": "stale",
  "base_state": "recovery",
  "numbers_ready": true,
  "event": {
@@ -81,9 +81,9 @@
   "sample": false
  },
  "provisional_text": "Early data. NISAR has not finished checking it. Numbers may change.",
- "headline": "Most of the flooded land around Cyclone Arnab has probably drained.",
- "headline_key": "recovery.most",
- "sub": "The satellite looked again on 21 Nov, 24 days after landfall. The numbers are likely to change as more radar pictures arrive. Early data. NISAR has not finished checking it. Numbers may change.",
+ "headline": "No new radar pass in 16 days.",
+ "headline_key": "no_new_pass",
+ "sub": "This page shows the last radar picture, from 21 Nov. The satellite looked again on 21 Nov, 24 days after landfall. The numbers are likely to change as more radar pictures arrive. Early data. NISAR has not finished checking it. Numbers may change.",
  "lead": "The satellite looked again on 21 Nov, 24 days after landfall. The numbers are likely to change as more radar pictures arrive.",
  "since_last": {
   "prev_date": "2026-11-09",
@@ -1630,7 +1630,7 @@
    ]
   }
  },
- "template_state": "big_change",
+ "template_state": "no_new_pass",
  "radar_finding": "change_seen",
  "area_id": "godavari",
  "pass": {
@@ -1739,8 +1739,8 @@
   }
  ],
  "age": {
-  "days_since_pass": 15,
-  "text": "Last radar pass 15 days ago."
+  "days_since_pass": 16,
+  "text": "Last radar pass 16 days ago."
  },
  "archive": false,
  "alerts_ref": "data/processed/alerts.json",
