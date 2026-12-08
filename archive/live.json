@@ -1,5 +1,5 @@
 {
-  "ref": "41e8b4c210f30724d5b3e4fe08914a37e85e16c2",
+  "ref": "d1875494449f597ac6d1fd08408e9d6360d1ef18",
   "scenes": [
     "data/h5/L_COAST_20261004_T055.h5",
     "data/h5/L_COAST_20261016_T055.h5",
@@ -10,6 +10,7 @@
     "data/h5/L_SEA_20261015_T048.h5",
     "data/h5/L_SEA_20261027_T048.h5",
     "data/h5/L_SEA_20261108_T048.h5",
-    "data/h5/L_SEA_20261120_T048.h5"
+    "data/h5/L_SEA_20261120_T048.h5",
+    "data/h5/L_SEA_20261202_T048.h5"
   ]
 }
