@@ -1,7 +1,7 @@
 {
  "schema": "findings-v1",
- "built_utc": "2026-12-07T17:23:33Z",
- "built_text": "7 Dec 2026, 22:53 IST",
+ "built_utc": "2026-12-08T17:03:46Z",
+ "built_text": "8 Dec 2026, 22:33 IST",
  "event_id": "arnab_2026",
  "official_banner": "This is not an official warning. For alerts, follow IMD, APSDMA and your district officers.",
  "official_links": [
@@ -32,13 +32,13 @@
   "basemap": "Map data: Esri, HERE, Garmin, OpenStreetMap contributors",
   "disclaimer": "Built by team SpaceBros for the NASA Space Apps Challenge 2026. Not an official NASA, ISRO, IMD or government product, and not a warning service."
  },
- "data_as_of": "2026-11-21T00:01:08Z",
- "data_as_of_text": "Radar picture taken 21 Nov 2026, 05:31, IST",
+ "data_as_of": "2026-12-02T13:01:52Z",
+ "data_as_of_text": "Radar picture taken 2 Dec 2026, 18:31, IST",
  "timestamps": {
-  "picture": "Radar picture taken 21 Nov 2026, 05:31, IST",
-  "built": "Summary updated 7 Dec 2026, 22:53 IST"
+  "picture": "Radar picture taken 2 Dec 2026, 18:31, IST",
+  "built": "Summary updated 8 Dec 2026, 22:33 IST"
  },
- "stale": true,
+ "stale": false,
  "next_pass": {
   "role": "COAST",
   "track": 55,
@@ -46,7 +46,7 @@
   "date": "2026-12-15",
   "expected_utc": "2026-12-15T00:01:08Z",
   "first_expected": "2026-12-03",
-  "days_until": 8,
+  "days_until": 7,
   "overdue": true,
   "basis": "last pass of the same track + n x 12 days (NISAR repeat), first date on or after today",
   "text": "A radar pass was expected about 3 Dec but is not in the catalogue yet. The next one is about 15 Dec. Dates can shift."
@@ -62,12 +62,12 @@
   {
    "role": "SEA",
    "track": 48,
-   "last_pass": "2026-11-20",
-   "date": "2026-12-02",
-   "expected_utc": "2026-12-02T13:01:52Z"
+   "last_pass": "2026-12-02",
+   "date": "2026-12-14",
+   "expected_utc": "2026-12-14T13:01:52Z"
   }
  ],
- "state": "stale",
+ "state": "recovery",
  "base_state": "recovery",
  "numbers_ready": true,
  "event": {
@@ -81,9 +81,9 @@
   "sample": false
  },
  "provisional_text": "Early data. NISAR has not finished checking it. Numbers may change.",
- "headline": "No new radar pass in 16 days.",
- "headline_key": "no_new_pass",
- "sub": "This page shows the last radar picture, from 21 Nov. The satellite looked again on 21 Nov, 24 days after landfall. The numbers are likely to change as more radar pictures arrive. Early data. NISAR has not finished checking it. Numbers may change.",
+ "headline": "Most of the flooded land around Cyclone Arnab has probably drained.",
+ "headline_key": "recovery.most",
+ "sub": "The satellite looked again on 21 Nov, 24 days after landfall. The numbers are likely to change as more radar pictures arrive. Early data. NISAR has not finished checking it. Numbers may change.",
  "lead": "The satellite looked again on 21 Nov, 24 days after landfall. The numbers are likely to change as more radar pictures arrive.",
  "since_last": {
   "prev_date": "2026-11-09",
@@ -1051,6 +1051,28 @@
  },
  "updates": [
   {
+   "id": "2026-12-02",
+   "kind": "sea",
+   "date": "2026-12-02",
+   "scene_ids": [
+    "L_SEA_20261202_T048"
+   ],
+   "days_after_landfall": 35,
+   "status": "VALIDATED",
+   "headline_key": "sea_after",
+   "headline": "Radar picture of the sea on 2 Dec.",
+   "text": "Radar picture of the sea on 2 Dec.",
+   "since_last": null,
+   "confounders": [],
+   "permalink": "#tab=happened&mode=radar&role=sea&d=2026-12-02",
+   "hash": "tab=happened&mode=radar&role=sea&d=2026-12-02",
+   "map_layer_id": "nisar_l_sea_20261202_t48_vv",
+   "start_utc": "2026-12-02T13:01:52Z",
+   "cataloged_utc": "2026-12-08T16:58:21Z",
+   "big_numbers": [],
+   "class_summary": null
+  },
+  {
    "id": "2026-11-21",
    "kind": "coast",
    "date": "2026-11-21",
@@ -1630,7 +1652,7 @@
    ]
   }
  },
- "template_state": "no_new_pass",
+ "template_state": "big_change",
  "radar_finding": "change_seen",
  "area_id": "godavari",
  "pass": {
@@ -1739,8 +1761,8 @@
   }
  ],
  "age": {
-  "days_since_pass": 16,
-  "text": "Last radar pass 16 days ago."
+  "days_since_pass": 17,
+  "text": "Last radar pass 17 days ago."
  },
  "archive": false,
  "alerts_ref": "data/processed/alerts.json",
