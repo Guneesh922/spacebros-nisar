@@ -1,5 +1,16 @@
 [
   {
+    "id": "view-20261202-d187549",
+    "label": "radar scenes up to 2 Dec 2026, before the 3 Dec 2026 update",
+    "path": "archive/view-20261202-d187549/app/dashboard-mockup/",
+    "ref": "d1875494449f597ac6d1fd08408e9d6360d1ef18",
+    "saved_utc": "2026-12-09T19:19:40Z",
+    "latest": {
+      "coast": "2026-11-21",
+      "sea": "2026-12-02"
+    }
+  },
+  {
     "id": "view-20261121-41e8b4c",
     "label": "radar scenes up to 21 Nov 2026, before the 2 Dec 2026 update",
     "path": "archive/view-20261121-41e8b4c/app/dashboard-mockup/",

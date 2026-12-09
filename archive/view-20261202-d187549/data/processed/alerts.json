@@ -1,0 +1,212 @@
+{
+ "schema": "alerts-v2",
+ "area_id": "godavari",
+ "built_utc": "2026-12-08T16:58:22Z",
+ "gdacs": {
+  "fetched_utc": "2026-12-08T16:58:22Z",
+  "ok": true,
+  "error": null,
+  "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH",
+  "credit": "GDACS (EC JRC / UN OCHA)",
+  "items": [
+   {
+    "id": "1001351",
+    "type": "TC",
+    "name": "Tropical Cyclone AKVAN-26",
+    "alert_level": "Green",
+    "from": "2026-11-16T18:00:00Z",
+    "to": "2026-11-19T18:00:00Z",
+    "link": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
+    "countries": "India",
+    "current": false,
+    "point": [
+     84.7,
+     17.2
+    ],
+    "severity_text": "Tropical Depression (maximum wind speed of 83 km/h)"
+   },
+   {
+    "id": "1001346",
+    "type": "TC",
+    "name": "Tropical Cyclone MURASU-26",
+    "alert_level": "Red",
+    "from": "2026-11-01T00:00:00Z",
+    "to": "2026-11-03T06:00:00Z",
+    "link": "https://www.gdacs.org/report.aspx?eventid=1001346&episodeid=10&eventtype=TC",
+    "countries": "India",
+    "current": false,
+    "point": [
+     80.2,
+     15.8
+    ],
+    "severity_text": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)"
+   },
+   {
+    "id": "1001345",
+    "type": "TC",
+    "name": "Tropical Cyclone ARNAB-26",
+    "alert_level": "Red",
+    "from": "2026-10-26T00:00:00Z",
+    "to": "2026-10-28T06:00:00Z",
+    "link": "https://www.gdacs.org/report.aspx?eventid=1001345&episodeid=10&eventtype=TC",
+    "countries": "India",
+    "current": false,
+    "point": [
+     81.8,
+     16.4
+    ],
+    "severity_text": "Tropical Storm (maximum wind speed of 222 km/h)"
+   },
+   {
+    "id": "1104248",
+    "type": "FL",
+    "name": "Flood in India",
+    "alert_level": "Green",
+    "from": "2026-10-20T01:00:00Z",
+    "to": "2026-11-04T01:00:00Z",
+    "link": "https://www.gdacs.org/report.aspx?eventid=1104248&episodeid=4&eventtype=FL",
+    "countries": "India",
+    "current": false,
+    "point": [
+     80.1661,
+     15.446
+    ],
+    "severity_text": "Magnitude 0",
+    "source": "GLOFAS",
+    "affected_bbox": [
+     80.1211,
+     15.4009,
+     80.2112,
+     15.491
+    ]
+   }
+  ]
+ },
+ "sachet": {
+  "snapshot_utc": "2026-12-03T05:19:06Z",
+  "ok": false,
+  "error": "ParseError: mismatched tag: line 10, column 2",
+  "url": "https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml",
+  "credit": "NDMA SACHET (CAP Integrated Alert System); feed states copyright 'public domain'",
+  "items": [
+   {
+    "id": "1796203886923008",
+    "headline": "There is a possibility of lightning in your area. During thunderstorms, avoid trees, towers, poles, fields, and open spaces. Seek shelter in safe buildings - Andhra Pradesh Government.",
+    "area": "tpt-srikalahasti Mandal",
+    "issued": "2026-12-02T15:01:59+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796203886923008",
+    "category": "Met"
+   },
+   {
+    "id": "1796203265329008",
+    "headline": "There is a possibility of lightning in your area. During thunderstorms, avoid trees, towers, poles, fields, and open spaces. Seek shelter in safe buildings - Andhra Pradesh Government.",
+    "area": "tpt-venkatagiri Mandal",
+    "issued": "2026-12-02T14:51:40+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796203265329008",
+    "category": "Met"
+   },
+   {
+    "id": "1796199917025008",
+    "headline": "Lightning is Likely to occur over tpt-srikalahasti Mandal . Please follow SDMA guidelines.",
+    "area": "tpt-srikalahasti Mandal",
+    "issued": "2026-12-02T13:56:02+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796199917025008",
+    "category": "Met"
+   },
+   {
+    "id": "1796199840594008",
+    "headline": "Lightning is Likely to occur over nlr-buchireddipalem Mandal . Please follow SDMA guidelines.",
+    "area": "nlr-buchireddipalem Mandal",
+    "issued": "2026-12-02T13:54:35+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796199840594008",
+    "category": "Met"
+   },
+   {
+    "id": "1796199745108008",
+    "headline": "Lightning is Likely to occur over tpt-yerpedu, nlr-bogole mandals . Please follow SDMA guidelines.",
+    "area": "tpt-yerpedu, nlr-bogole mandals",
+    "issued": "2026-12-02T13:53:04+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796199745108008",
+    "category": "Met"
+   },
+   {
+    "id": "1796199216259008",
+    "headline": "Lightning is Likely to occur over nlr-dagadarthi, nlr-sangam mandals . Please follow SDMA guidelines.",
+    "area": "nlr-dagadarthi, nlr-sangam mandals",
+    "issued": "2026-12-02T13:44:57+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796199216259008",
+    "category": "Met"
+   },
+   {
+    "id": "1796196020734008",
+    "headline": "Lightning is Likely to occur over nlr-rapur Mandal . Please follow SDMA guidelines.",
+    "area": "nlr-rapur Mandal",
+    "issued": "2026-12-02T12:50:59+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796196020734008",
+    "category": "Met"
+   },
+   {
+    "id": "1796195770116008",
+    "headline": "Lightning is Likely to occur over nlr-podalakur Mandal . Please follow SDMA guidelines.",
+    "area": "nlr-podalakur Mandal",
+    "issued": "2026-12-02T12:46:50+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796195770116008",
+    "category": "Met"
+   },
+   {
+    "id": "1796195635084008",
+    "headline": "Lightning is Likely to occur over nlr-manubolu Mandal . Please follow SDMA guidelines.",
+    "area": "nlr-manubolu Mandal",
+    "issued": "2026-12-02T12:44:52+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796195635084008",
+    "category": "Met"
+   },
+   {
+    "id": "1796193360656008",
+    "headline": "Lightning is Likely to occur over nlr-venkatachalam, nlr-muthukur mandals . Please follow SDMA guidelines.",
+    "area": "nlr-venkatachalam, nlr-muthukur mandals",
+    "issued": "2026-12-02T12:06:58+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796193360656008",
+    "category": "Met"
+   },
+   {
+    "id": "1795793205019008",
+    "headline": "There is a possibility of lightning in your area. During thunderstorms, avoid trees, towers, poles, fields, and open spaces. Seek shelter in safe buildings - Andhra Pradesh Government.",
+    "area": "atp-pamidi Mandal",
+    "issued": "2026-11-27T20:57:21+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795793205019008",
+    "category": "Met"
+   },
+   {
+    "id": "1795774655895008",
+    "headline": "There is a possibility of lightning in your area. During thunderstorms, avoid trees, towers, poles, fields, and open spaces. Seek shelter in safe buildings - Andhra Pradesh Government.",
+    "area": "knl-holagunda Mandal",
+    "issued": "2026-11-27T15:48:18+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795774655895008",
+    "category": "Met"
+   },
+   {
+    "id": "1795705804048008",
+    "headline": "Lightning is Very Likely to occur over atp-uravakonda Mandal . Please follow SDMA guidelines.",
+    "area": "atp-uravakonda Mandal",
+    "issued": "2026-11-26T20:41:04+05:30",
+    "source": "Andhra Pradesh SDMA",
+    "link": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795705804048008",
+    "category": "Met"
+   }
+  ]
+ },
+ "none_text": "No current alerts for this area from GDACS or SACHET."
+}
