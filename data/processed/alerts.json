@@ -1,7 +1,7 @@
 {
  "schema": "alerts-v2",
  "area_id": "godavari",
- "built_utc": "2026-12-09T19:10:09Z",
+ "built_utc": "2026-12-10T21:02:33Z",
  "gdacs": {
   "fetched_utc": "2026-12-08T16:58:22Z",
   "ok": false,
