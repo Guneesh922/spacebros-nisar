@@ -1870,11 +1870,21 @@
  "archive": true,
  "as_of_utc": "2026-12-03T00:01:08Z",
  "alerts_ref": "data/processed/alerts.json",
- "revision": 1,
- "revision_log": [],
+ "revision": 2,
+ "revision_log": [
+  {
+   "revision": 2,
+   "utc": "2026-12-11T22:15:24Z",
+   "changed": [
+    "by_date",
+    "class_stats"
+   ],
+   "reason": "inputs changed: by_date; new-water numbers changed"
+  }
+ ],
  "inputs_detail": {
-  "by_date": "7375d5fb26237be320b9969c651c947932557e419f03d149bae937c86bd2aa63",
-  "class_stats": "4e8754ef9c4b31d32f9fd75c204d9fc49cf7cc512722c08965be5de2e435b0ca",
+  "by_date": "487e857f22eb0c410aaa0086e289d1eaf571c739dc35199b10aae4bceb99211e",
+  "class_stats": "0fda7d6a44a932c8e900943ebc4648c1600b33fb043d9e0474f1fb089e167951",
   "catalog": "16686aa3c780db71aa7a81d28a374450ee0add6890fa84293a105443be79d76b",
   "events": "07dd938e4449915307470e652be6c761f2ae040d46c99cd4ddddf8a3007df8a3",
   "templates": "56fed20c859bd857d4bf5423ce73305200378f8d8cccccf464449e174627b675",
@@ -1883,5 +1893,5 @@
   "baseline": "837adb1a918e3fe4dc560ebd017699fed522a11ccc256fa16726f64fe24e994a",
   "builder": "010f4579d37ac9409e3324c71306385d7be210f5879c9cbab8e8df3193c1d395"
  },
- "inputs_sha256": "45ae1f92f80ca6ff0770e4c7bb24e632f91c5b8a2f2be5bca85229b42a23ff79"
+ "inputs_sha256": "7248e61646ec8540c0bc054c0a8e4aeb039c0d9f014ef086170684eb7ea7efb5"
 }
