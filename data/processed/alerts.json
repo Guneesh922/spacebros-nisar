@@ -1,9 +1,9 @@
 {
  "schema": "alerts-v2",
  "area_id": "godavari",
- "built_utc": "2026-12-11T22:09:19Z",
+ "built_utc": "2026-12-12T20:54:08Z",
  "gdacs": {
-  "fetched_utc": "2026-12-11T22:09:19Z",
+  "fetched_utc": "2026-12-12T20:54:08Z",
   "ok": true,
   "error": null,
   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH",
@@ -73,12 +73,7 @@
     ],
     "severity_text": "Magnitude 0",
     "source": "GLOFAS",
-    "affected_bbox": [
-     80.1211,
-     15.4009,
-     80.2112,
-     15.491
-    ]
+    "affected_bbox": null
    }
   ]
  },
