@@ -1,7 +1,7 @@
 {
  "schema": "findings-v1",
- "built_utc": "2026-12-12T21:00:40Z",
- "built_text": "13 Dec 2026, 02:30 IST",
+ "built_utc": "2026-12-13T20:11:14Z",
+ "built_text": "14 Dec 2026, 01:41 IST",
  "event_id": "arnab_2026",
  "official_banner": "This is not an official warning. For alerts, follow IMD, APSDMA and your district officers.",
  "official_links": [
@@ -36,7 +36,7 @@
  "data_as_of_text": "Radar picture taken 3 Dec 2026, 05:31, IST",
  "timestamps": {
   "picture": "Radar picture taken 3 Dec 2026, 05:31, IST",
-  "built": "Summary updated 13 Dec 2026, 02:30 IST"
+  "built": "Summary updated 14 Dec 2026, 01:41 IST"
  },
  "stale": false,
  "next_pass": {
@@ -46,7 +46,7 @@
   "date": "2026-12-15",
   "expected_utc": "2026-12-15T00:01:08Z",
   "first_expected": "2026-12-15",
-  "days_until": 3,
+  "days_until": 2,
   "overdue": false,
   "basis": "last pass of the same track + n x 12 days (NISAR repeat), first date on or after today",
   "text": "Next radar pass expected about 15 Dec. This is a schedule estimate. It can shift."
@@ -67,8 +67,8 @@
    "expected_utc": "2026-12-14T13:01:52Z"
   }
  ],
- "state": "recovery",
- "base_state": "recovery",
+ "state": "watch",
+ "base_state": "watch",
  "numbers_ready": true,
  "event": {
   "id": "arnab_2026",
@@ -81,9 +81,9 @@
   "sample": false
  },
  "provisional_text": "Early data. NISAR has not finished checking it. Numbers may change.",
- "headline": "More land is probably flooded than on the last radar pass.",
- "headline_key": "worse",
- "sub": "The satellite looked again on 3 Dec, 36 days after landfall. The numbers are likely to change as more radar pictures arrive. Early data. NISAR has not finished checking it. Numbers may change.",
+ "headline": "Calm on the coast. No active storm.",
+ "headline_key": "watch",
+ "sub": "No storm is being tracked right now. The latest radar picture is from 3 Dec. Some mandals still show probable open water. Ask your local officials. October to December is the main cyclone season on this coast. Storms from the Bay of Bengal are most likely now. For alerts, see IMD. Early data. NISAR has not finished checking it. Numbers may change.",
  "lead": "The satellite looked again on 3 Dec, 36 days after landfall. The numbers are likely to change as more radar pictures arrive.",
  "since_last": {
   "prev_date": "2026-11-21",
@@ -127,50 +127,39 @@
  },
  "big_numbers": [
   {
-   "id": "top_mandal",
-   "value": "4",
-   "unit": "in every 100 acres",
-   "label": "of Rajahmundry (Urban) was probably under water, give or take 1",
-   "mandal": "Rajahmundry (Urban)",
-   "raw": 3.63,
-   "err": 0.75,
+   "id": "flooded_count",
+   "value": "1",
+   "unit": "mandals",
+   "label": "mandals probably flooded",
+   "raw": 1,
    "source_file": "data/processed/mandal_rank.json",
-   "fmt": "num",
-   "source": "data/processed/mandal_rank.json#by_date.2026-12-03.rows.11.water_pct",
-   "err_source": "data/processed/mandal_rank.json#by_date.2026-12-03.rows.11.err",
-   "err_fmt": "err_text"
-  },
-  {
-   "id": "change",
-   "value": "+3",
-   "unit": "points",
-   "label": "change in Rajahmundry (Urban) since the last radar pass",
-   "raw": 2.67,
-   "source_file": "data/processed/mandal_rank.json",
-   "fmt": "signed",
-   "source": {
-    "derived": "difference",
-    "inputs": [
-     "data/processed/mandal_rank.json#by_date.2026-12-03.rows.11.water_pct",
-     "data/processed/mandal_rank.json#by_date.2026-11-21.rows.11.water_pct"
-    ]
-   }
-  },
-  {
-   "id": "days_after",
-   "value": "36",
-   "unit": "days",
-   "label": "after the storm reached land, when this radar picture was taken",
-   "raw": 36,
-   "source_file": "data/events/ (landfall_day) and data/h5/catalog.json",
    "fmt": "int",
    "source": {
-    "derived": "days_between",
+    "derived": "count_flooded",
     "inputs": [
-     "data/processed/mandal_rank.json#by_date.2026-12-03.date",
-     "data/processed/events.json#events.0.landfall.date"
+     "data/processed/mandal_rank.json#by_date.2026-12-03.rows"
     ]
    }
+  },
+  {
+   "id": "days_to_next",
+   "value": "2",
+   "unit": "days",
+   "label": "until the next radar pass, about",
+   "raw": 2,
+   "source_file": "data/h5/catalog.json",
+   "fmt": "int",
+   "source": "runtime: last pass date + 12 days - build date"
+  },
+  {
+   "id": "days_since_pass",
+   "value": "10",
+   "unit": "days",
+   "label": "since the last radar pass",
+   "raw": 10,
+   "source_file": "data/h5/catalog.json",
+   "fmt": "int",
+   "source": "runtime: build date - last pass date"
   }
  ],
  "map_layer_id": "nisar_class_new_water",
@@ -1674,43 +1663,29 @@
   },
   {
    "key": "big_numbers[0].value",
-   "text": "4",
-   "raw": 3.63,
-   "fmt": "num",
-   "source": "data/processed/mandal_rank.json#by_date.2026-12-03.rows.11.water_pct"
-  },
-  {
-   "key": "big_numbers[0].err",
    "text": "1",
-   "raw": 0.75,
-   "fmt": "err_text",
-   "source": "data/processed/mandal_rank.json#by_date.2026-12-03.rows.11.err"
+   "raw": 1,
+   "fmt": "int",
+   "source": {
+    "derived": "count_flooded",
+    "inputs": [
+     "data/processed/mandal_rank.json#by_date.2026-12-03.rows"
+    ]
+   }
   },
   {
    "key": "big_numbers[1].value",
-   "text": "+3",
-   "raw": 2.67,
-   "fmt": "signed",
-   "source": {
-    "derived": "difference",
-    "inputs": [
-     "data/processed/mandal_rank.json#by_date.2026-12-03.rows.11.water_pct",
-     "data/processed/mandal_rank.json#by_date.2026-11-21.rows.11.water_pct"
-    ]
-   }
+   "text": "2",
+   "raw": 2,
+   "fmt": "int",
+   "source": "runtime: last pass date + 12 days - build date"
   },
   {
    "key": "big_numbers[2].value",
-   "text": "36",
-   "raw": 36,
+   "text": "10",
+   "raw": 10,
    "fmt": "int",
-   "source": {
-    "derived": "days_between",
-    "inputs": [
-     "data/processed/mandal_rank.json#by_date.2026-12-03.date",
-     "data/processed/events.json#events.0.landfall.date"
-    ]
-   }
+   "source": "runtime: build date - last pass date"
   }
  ],
  "sources": {
@@ -1741,22 +1716,14 @@
    ]
   },
   "comparison_line.normal_km2": "data/web/class_stats.json#classes.normal|k=3.0.new_water_km2",
-  "big_numbers[0].value": "data/processed/mandal_rank.json#by_date.2026-12-03.rows.11.water_pct",
-  "big_numbers[0].err": "data/processed/mandal_rank.json#by_date.2026-12-03.rows.11.err",
-  "big_numbers[1].value": {
-   "derived": "difference",
+  "big_numbers[0].value": {
+   "derived": "count_flooded",
    "inputs": [
-    "data/processed/mandal_rank.json#by_date.2026-12-03.rows.11.water_pct",
-    "data/processed/mandal_rank.json#by_date.2026-11-21.rows.11.water_pct"
+    "data/processed/mandal_rank.json#by_date.2026-12-03.rows"
    ]
   },
-  "big_numbers[2].value": {
-   "derived": "days_between",
-   "inputs": [
-    "data/processed/mandal_rank.json#by_date.2026-12-03.date",
-    "data/processed/events.json#events.0.landfall.date"
-   ]
-  }
+  "big_numbers[1].value": "runtime: last pass date + 12 days - build date",
+  "big_numbers[2].value": "runtime: build date - last pass date"
  },
  "template_state": "big_change",
  "radar_finding": "change_seen",
@@ -1867,12 +1834,12 @@
   }
  ],
  "age": {
-  "days_since_pass": 9,
-  "text": "Last radar pass 9 days ago."
+  "days_since_pass": 10,
+  "text": "Last radar pass 10 days ago."
  },
  "archive": false,
  "alerts_ref": "data/processed/alerts.json",
- "revision": 2,
+ "revision": 3,
  "revision_log": [
   {
    "revision": 2,
@@ -1882,11 +1849,20 @@
     "class_stats"
    ],
    "reason": "inputs changed: by_date; new-water numbers changed"
+  },
+  {
+   "revision": 3,
+   "utc": "2026-12-13T20:11:14Z",
+   "changed": [
+    "by_date",
+    "class_stats"
+   ],
+   "reason": "inputs changed: by_date; new-water numbers changed"
   }
  ],
  "inputs_detail": {
-  "by_date": "487e857f22eb0c410aaa0086e289d1eaf571c739dc35199b10aae4bceb99211e",
-  "class_stats": "0fda7d6a44a932c8e900943ebc4648c1600b33fb043d9e0474f1fb089e167951",
+  "by_date": "7375d5fb26237be320b9969c651c947932557e419f03d149bae937c86bd2aa63",
+  "class_stats": "4e8754ef9c4b31d32f9fd75c204d9fc49cf7cc512722c08965be5de2e435b0ca",
   "catalog": "16686aa3c780db71aa7a81d28a374450ee0add6890fa84293a105443be79d76b",
   "events": "07dd938e4449915307470e652be6c761f2ae040d46c99cd4ddddf8a3007df8a3",
   "templates": "56fed20c859bd857d4bf5423ce73305200378f8d8cccccf464449e174627b675",
@@ -1895,5 +1871,5 @@
   "baseline": "837adb1a918e3fe4dc560ebd017699fed522a11ccc256fa16726f64fe24e994a",
   "builder": "010f4579d37ac9409e3324c71306385d7be210f5879c9cbab8e8df3193c1d395"
  },
- "inputs_sha256": "7248e61646ec8540c0bc054c0a8e4aeb039c0d9f014ef086170684eb7ea7efb5"
+ "inputs_sha256": "45ae1f92f80ca6ff0770e4c7bb24e632f91c5b8a2f2be5bca85229b42a23ff79"
 }
