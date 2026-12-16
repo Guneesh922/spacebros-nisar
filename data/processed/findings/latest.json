@@ -1,7 +1,7 @@
 {
  "schema": "findings-v1",
- "built_utc": "2026-12-16T01:29:32Z",
- "built_text": "16 Dec 2026, 06:59 IST",
+ "built_utc": "2026-12-16T16:22:42Z",
+ "built_text": "16 Dec 2026, 21:52 IST",
  "event_id": "arnab_2026",
  "official_banner": "This is not an official warning. For alerts, follow IMD, APSDMA and your district officers.",
  "official_links": [
@@ -32,11 +32,11 @@
   "basemap": "Map data: Esri, HERE, Garmin, OpenStreetMap contributors",
   "disclaimer": "Built by team SpaceBros for the NASA Space Apps Challenge 2026. Not an official NASA, ISRO, IMD or government product, and not a warning service."
  },
- "data_as_of": "2026-12-03T00:01:08Z",
- "data_as_of_text": "Radar picture taken 3 Dec 2026, 05:31, IST",
+ "data_as_of": "2026-12-14T13:01:36Z",
+ "data_as_of_text": "Radar picture taken 14 Dec 2026, 18:31, IST",
  "timestamps": {
-  "picture": "Radar picture taken 3 Dec 2026, 05:31, IST",
-  "built": "Summary updated 16 Dec 2026, 06:59 IST"
+  "picture": "Radar picture taken 14 Dec 2026, 18:31, IST",
+  "built": "Summary updated 16 Dec 2026, 21:52 IST"
  },
  "stale": false,
  "next_pass": {
@@ -62,9 +62,9 @@
   {
    "role": "SEA",
    "track": 48,
-   "last_pass": "2026-12-02",
-   "date": "2026-12-14",
-   "expected_utc": "2026-12-14T13:01:52Z"
+   "last_pass": "2026-12-14",
+   "date": "2026-12-26",
+   "expected_utc": "2026-12-26T13:01:36Z"
   }
  ],
  "state": "watch",
@@ -153,10 +153,10 @@
   },
   {
    "id": "days_since_pass",
-   "value": "13",
+   "value": "2",
    "unit": "days",
    "label": "since the last radar pass",
-   "raw": 13,
+   "raw": 2,
    "source_file": "data/h5/catalog.json",
    "fmt": "int",
    "source": "runtime: build date - last pass date"
@@ -1040,6 +1040,28 @@
  },
  "updates": [
   {
+   "id": "2026-12-14",
+   "kind": "sea",
+   "date": "2026-12-14",
+   "scene_ids": [
+    "L_SEA_20261214_T048"
+   ],
+   "days_after_landfall": 47,
+   "status": "VALIDATED",
+   "headline_key": "sea_after",
+   "headline": "Radar picture of the sea on 14 Dec.",
+   "text": "Radar picture of the sea on 14 Dec.",
+   "since_last": null,
+   "confounders": [],
+   "permalink": "#tab=happened&mode=radar&role=sea&d=2026-12-14",
+   "hash": "tab=happened&mode=radar&role=sea&d=2026-12-14",
+   "map_layer_id": "nisar_l_sea_20261214_t48_vv",
+   "start_utc": "2026-12-14T13:01:36Z",
+   "cataloged_utc": "2026-12-16T16:15:29Z",
+   "big_numbers": [],
+   "class_summary": null
+  },
+  {
    "id": "2026-12-03",
    "kind": "coast",
    "date": "2026-12-03",
@@ -1682,8 +1704,8 @@
   },
   {
    "key": "big_numbers[2].value",
-   "text": "13",
-   "raw": 13,
+   "text": "2",
+   "raw": 2,
    "fmt": "int",
    "source": "runtime: build date - last pass date"
   }

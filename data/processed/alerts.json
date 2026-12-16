@@ -1,9 +1,9 @@
 {
  "schema": "alerts-v2",
  "area_id": "godavari",
- "built_utc": "2026-12-16T01:24:14Z",
+ "built_utc": "2026-12-16T16:15:30Z",
  "gdacs": {
-  "fetched_utc": "2026-12-16T01:24:14Z",
+  "fetched_utc": "2026-12-16T16:15:30Z",
   "ok": true,
   "error": null,
   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH",

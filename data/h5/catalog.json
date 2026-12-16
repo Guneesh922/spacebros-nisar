@@ -1,6 +1,6 @@
 {
  "schema": "spacebros-h5-catalog-v1",
- "generated_utc": "2026-12-09T19:10:08Z",
+ "generated_utc": "2026-12-16T16:15:29Z",
  "scenes": [
   {
    "file": "data/h5/L_SEA_20261003_T048.h5",
@@ -461,6 +461,45 @@
    ],
    "available_utc": "2026-12-08T23:58:30Z",
    "cataloged_utc": "2026-12-09T19:10:08Z"
+  },
+  {
+   "file": "data/h5/L_SEA_20261214_T048.h5",
+   "scene_id": "L_SEA_20261214_T048",
+   "band": "L",
+   "role": "SEA",
+   "date": "2026-12-14",
+   "start_utc": "2026-12-14T13:01:36Z",
+   "track": 48,
+   "frame": 80,
+   "direction": "D",
+   "product_status": "VALIDATED",
+   "source_granule": "NISAR_L2_PR_GCOV_038_048_D_080_2005_QPDH_A_20261214T130136_20261214T130210_P05036_N_F_J_001",
+   "source_collection": "NISAR_L2_GCOV_V1",
+   "pols": [
+    "VH",
+    "VV"
+   ],
+   "posting_m": 100.0,
+   "multilook": 5,
+   "shape": [
+    3006,
+    3398
+   ],
+   "epsg": 32644,
+   "size_bytes": 14123934,
+   "sha256": "726ba5e522c7e48ee9b1a2b5e1fe4f7f151939751d8b845226211449928133cb",
+   "bounds_latlon": [
+    [
+     15.297569,
+     81.272022
+    ],
+    [
+     18.04115,
+     84.484096
+    ]
+   ],
+   "available_utc": "2026-12-16T10:08:36Z",
+   "cataloged_utc": "2026-12-16T16:15:29Z"
   }
  ]
 }
