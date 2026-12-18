@@ -1,7 +1,7 @@
 {
  "schema": "findings-v1",
- "built_utc": "2026-12-17T11:54:11Z",
- "built_text": "17 Dec 2026, 17:24 IST",
+ "built_utc": "2026-12-18T11:34:55Z",
+ "built_text": "18 Dec 2026, 17:04 IST",
  "event_id": "arnab_2026",
  "official_banner": "This is not an official warning. For alerts, follow IMD, APSDMA and your district officers.",
  "official_links": [
@@ -36,7 +36,7 @@
  "data_as_of_text": "Radar picture taken 14 Dec 2026, 18:31, IST",
  "timestamps": {
   "picture": "Radar picture taken 14 Dec 2026, 18:31, IST",
-  "built": "Summary updated 17 Dec 2026, 17:24 IST"
+  "built": "Summary updated 18 Dec 2026, 17:04 IST"
  },
  "stale": false,
  "next_pass": {
@@ -46,7 +46,7 @@
   "date": "2026-12-27",
   "expected_utc": "2026-12-27T00:01:08Z",
   "first_expected": "2026-12-15",
-  "days_until": 10,
+  "days_until": 9,
   "overdue": true,
   "basis": "last pass of the same track + n x 12 days (NISAR repeat), first date on or after today",
   "text": "A radar pass was expected about 15 Dec but is not in the catalogue yet. The next one is about 27 Dec. Dates can shift."
@@ -143,20 +143,20 @@
   },
   {
    "id": "days_to_next",
-   "value": "10",
+   "value": "9",
    "unit": "days",
    "label": "until the next radar pass, about",
-   "raw": 10,
+   "raw": 9,
    "source_file": "data/h5/catalog.json",
    "fmt": "int",
    "source": "runtime: last pass date + 12 days - build date"
   },
   {
    "id": "days_since_pass",
-   "value": "3",
+   "value": "4",
    "unit": "days",
    "label": "since the last radar pass",
-   "raw": 3,
+   "raw": 4,
    "source_file": "data/h5/catalog.json",
    "fmt": "int",
    "source": "runtime: build date - last pass date"
@@ -1697,15 +1697,15 @@
   },
   {
    "key": "big_numbers[1].value",
-   "text": "10",
-   "raw": 10,
+   "text": "9",
+   "raw": 9,
    "fmt": "int",
    "source": "runtime: last pass date + 12 days - build date"
   },
   {
    "key": "big_numbers[2].value",
-   "text": "3",
-   "raw": 3,
+   "text": "4",
+   "raw": 4,
    "fmt": "int",
    "source": "runtime: build date - last pass date"
   }
@@ -1856,8 +1856,8 @@
   }
  ],
  "age": {
-  "days_since_pass": 14,
-  "text": "Last radar pass 14 days ago."
+  "days_since_pass": 15,
+  "text": "Last radar pass 15 days ago."
  },
  "archive": false,
  "alerts_ref": "data/processed/alerts.json",

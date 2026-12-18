@@ -1288,7 +1288,7 @@
   ]
  },
  "provenance": {
-  "created_utc": "2026-12-17T11:54:09Z",
+  "created_utc": "2026-12-18T11:34:53Z",
   "credit": "NISAR L2 GCOV, NASA/JPL-Caltech and ISRO, via ASF DAAC (NASA Earthdata)",
   "tool": "tools/build_web.py (build_profile)",
   "h5_sources": [
