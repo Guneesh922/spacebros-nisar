@@ -1,6 +1,6 @@
 {
  "schema": "spacebros-h5-catalog-v1",
- "generated_utc": "2026-12-16T16:15:29Z",
+ "generated_utc": "2026-12-21T13:19:52Z",
  "scenes": [
   {
    "file": "data/h5/L_SEA_20261003_T048.h5",
@@ -500,6 +500,45 @@
    ],
    "available_utc": "2026-12-16T10:08:36Z",
    "cataloged_utc": "2026-12-16T16:15:29Z"
+  },
+  {
+   "file": "data/h5/L_COAST_20261215_T055.h5",
+   "scene_id": "L_COAST_20261215_T055",
+   "band": "L",
+   "role": "COAST",
+   "date": "2026-12-15",
+   "start_utc": "2026-12-15T00:01:09Z",
+   "track": 55,
+   "frame": 10,
+   "direction": "A",
+   "product_status": "VALIDATED",
+   "source_granule": "NISAR_L2_PR_GCOV_038_055_A_010_4005_DHDH_A_20261215T000109_20261215T000132_P05036_N_P_J_001",
+   "source_collection": "NISAR_L2_GCOV_V1",
+   "pols": [
+    "HH",
+    "HV"
+   ],
+   "posting_m": 20.0,
+   "multilook": 2,
+   "shape": [
+    5008,
+    5360
+   ],
+   "epsg": 32644,
+   "size_bytes": 55532509,
+   "sha256": "d8aa026c84ffa7814bc5c94ece2900693ff9c71f46d94d8ddf2b7a9955065c5f",
+   "bounds_latlon": [
+    [
+     16.194896,
+     81.597178
+    ],
+    [
+     17.105461,
+     82.607451
+    ]
+   ],
+   "available_utc": "2026-12-20T20:16:53Z",
+   "cataloged_utc": "2026-12-21T13:19:52Z"
   }
  ]
 }
